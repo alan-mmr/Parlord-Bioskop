@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <!-- ============================================================
+       Parlord Bioskop — Landing Page
+       Framework  : Bootstrap 5.3 (CDN)
+       Custom CSS : css/style.css
+       Custom JS  : js/script.js
+       Icons      : Bootstrap Icons 1.11
+       Fonts      : Google Fonts (Outfit, Inter)
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Parlord Bioskop — Pengalaman sinema premium di pusat hiburan terbaik kota. Beli tiket online, pilih kursi, nikmati film favorit kamu." />
+  <meta name="keywords" content="parlord bioskop, tiket bioskop, beli tiket online, film terbaru, cinema" />
+  <title>Parlord Bioskop — Pengalaman Sinema Premium</title>
+
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+
+  <!-- Bootstrap Icons 1.11 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ==============================================================
+       NAVBAR
+       ============================================================== -->
+  <nav id="parlordNavbar" class="navbar-parlord">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between w-100 gap-3">
+
+        <!-- Brand Logo -->
+        <a href="#hero" class="navbar-brand-logo">
+          <div class="navbar-brand-icon">🎬</div>
+          <span class="navbar-brand-text">Parlord<span> Bioskop</span></span>
+        </a>
+
+        <!-- Desktop Nav Links (hide on mobile via Bootstrap) -->
+        <ul class="d-none d-lg-flex list-unstyled mb-0 gap-1 align-items-center">
+          <li><a href="#hero" class="nav-link-custom active">Beranda</a></li>
+          <li><a href="#now-playing" class="nav-link-custom">Film Tayang</a></li>
+          <li><a href="#schedule" class="nav-link-custom">Jadwal</a></li>
+          <li><a href="#pricing" class="nav-link-custom">Harga Tiket</a></li>
+          <li><a href="#facilities" class="nav-link-custom">Fasilitas</a></li>
+          <li><a href="#promo" class="nav-link-custom">Promo</a></li>
+        </ul>
+
+        <!-- CTA Button -->
+        <a href="#now-playing" class="nav-link-custom btn-nav-ticket d-none d-md-inline-flex align-items-center gap-2">
+          <i class="bi bi-ticket-perforated-fill"></i> Beli Tiket
+        </a>
+
+        <!-- Mobile Toggle (Bootstrap) -->
+        <button class="navbar-toggler d-lg-none border-0 p-1" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation"
+          style="background:transparent; color:var(--text-primary);">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="collapse w-100" id="mobileMenu">
+        <ul class="list-unstyled py-3 d-flex flex-column gap-1">
+          <li><a href="#hero" class="nav-link-custom">Beranda</a></li>
+          <li><a href="#now-playing" class="nav-link-custom">Film Tayang</a></li>
+          <li><a href="#schedule" class="nav-link-custom">Jadwal</a></li>
+          <li><a href="#pricing" class="nav-link-custom">Harga Tiket</a></li>
+          <li><a href="#facilities" class="nav-link-custom">Fasilitas</a></li>
+          <li><a href="#promo" class="nav-link-custom">Promo</a></li>
+          <li class="mt-2">
+            <a href="#now-playing" class="btn-nav-ticket nav-link-custom d-inline-flex align-items-center gap-2">
+              <i class="bi bi-ticket-perforated-fill"></i> Beli Tiket
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==============================================================
+       HERO SECTION
+       ============================================================== -->
+  <section id="hero" class="hero-section">
+
+    <!-- Background image: Avatar Fire and Ash used as cinematic backdrop -->
+    <div class="hero-bg-image"></div>
+    <div class="hero-bg"></div>
+
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Sedang Tayang Sekarang
+          </div>
+
+          <h1 class="hero-title">
+            Rasakan Pengalaman<br />
+            Sinema <span class="highlight">Premium</span><br />
+            di Parlord Bioskop
+          </h1>
+
+          <p class="hero-subtitle">
+            Nikmati film-film terbaik dunia dengan teknologi layar terkini,
+            sound system imersif, dan kursi premium yang memanjakan.
+            Beli tiket online, pilih kursi favorit — semua dari genggaman tanganmu.
+          </p>
+
+          <!-- Search Bar -->
+          <div class="hero-search-wrapper">
+            <i class="bi bi-search"></i>
+            <input id="heroSearchInput" class="hero-search-input" type="text"
+              placeholder="Cari film, genre, atau jadwal..." />
+            <button class="btn-nav-ticket nav-link-custom"
+              onclick="document.getElementById('now-playing').scrollIntoView({behavior:'smooth'})">
+              Cari
+            </button>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#now-playing" class="btn-primary-parlord">
+              <i class="bi bi-play-circle-fill"></i> Lihat Film Tayang
+            </a>
+            <a href="#pricing" class="btn-outline-parlord">
+              <i class="bi bi-ticket-perforated"></i> Cek Harga Tiket
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">50+</div>
+              <div class="hero-stat-label">Film Tayang</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">12</div>
+              <div class="hero-stat-label">Studio Premium</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">4K</div>
+              <div class="hero-stat-label">Teknologi Layar</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">1Jt+</div>
+              <div class="hero-stat-label">Penonton Puas</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       TICKER / MARQUEE
+       ============================================================== -->
+  <div class="ticker-section">
+    <div style="overflow:hidden; display:flex;">
+      <div class="ticker-track">
+        <span class="ticker-item">Sore: Istri dari Masa Depan</span>
+        <span class="ticker-item">Avatar: Fire and Ash</span>
+        <span class="ticker-item">Avatar: The Way of Water</span>
+        <span class="ticker-item">Avatar (2009)</span>
+        <span class="ticker-item">Avengers: Endgame</span>
+        <span class="ticker-item">Tiket Online Tersedia</span>
+        <span class="ticker-item">Studio 4DX · IMAX · Dolby</span>
+        <span class="ticker-item">Parlord Bioskop — Premium Experience</span>
+        <span class="ticker-item">Sore: Istri dari Masa Depan</span>
+        <span class="ticker-item">Avatar: Fire and Ash</span>
+        <span class="ticker-item">Avatar: The Way of Water</span>
+        <span class="ticker-item">Avatar (2009)</span>
+        <span class="ticker-item">Avengers: Endgame</span>
+        <span class="ticker-item">Tiket Online Tersedia</span>
+        <span class="ticker-item">Studio 4DX · IMAX · Dolby</span>
+        <span class="ticker-item">Parlord Bioskop — Premium Experience</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==============================================================
+       NOW PLAYING SECTION
+       ============================================================== -->
+  <section id="now-playing" class="section-now-playing">
+    <div class="container">
+
+      <!-- Heading -->
+      <span class="section-tag fade-in-up">🎬 Sedang Tayang</span>
+      <div class="row align-items-end mb-2">
+        <div class="col">
+          <h2 class="section-title fade-in-up">Film yang Sedang Tayang</h2>
+          <p class="section-subtitle fade-in-up">Pilih film favoritmu dan pesan tiket sekarang — kursi terbatas!</p>
+        </div>
+        <div class="col-auto d-none d-md-block fade-in-up">
+          <a href="#" class="btn-outline-parlord" style="font-size:0.82rem; padding:9px 20px;">
+            Lihat Semua <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+      <div class="divider-line fade-in-up mb-4"></div>
+
+      <!-- Genre Filter Pills -->
+      <div class="genre-filter-wrapper fade-in-up">
+        <button class="genre-pill active" type="button">Semua</button>
+        <button class="genre-pill" type="button">Action</button>
+        <button class="genre-pill" type="button">Drama</button>
+        <button class="genre-pill" type="button">Sci-Fi</button>
+        <button class="genre-pill" type="button">Romance</button>
+        <button class="genre-pill" type="button">Animation</button>
+      </div>
+
+      <!-- Movie Cards Grid -->
+      <div class="row g-4">
+
+        <!-- Card 1: Sore: Istri dari Masa Depan -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2d4 fade-in-up">
+          <div class="movie-card">
+            <div class="movie-poster-wrapper">
+              <!--
+                Poster: Sore: Istri dari Masa Depan (2025)
+                Source: The Movie Database (TMDB)
+              -->
+              <img class="movie-poster" src="https://image.tmdb.org/t/p/w500/rpqkqiqv1nl9MbdnOLKLbqqkJSj.jpg"
+                alt="Poster film Sore: Istri dari Masa Depan" loading="lazy" />
+              <span class="movie-genre-tag">Romance</span>
+              <div class="movie-rating">
+                <i class="bi bi-star-fill"></i> 8.2
+              </div>
+              <div class="movie-poster-overlay">
+                <a href="#" class="btn-watch-trailer" target="_blank" rel="noopener">
+                  <i class="bi bi-play-fill"></i> Trailer
+                </a>
+              </div>
+            </div>
+            <div class="movie-info">
+              <h3 class="movie-title">Sore: Istri dari Masa Depan</h3>
+              <div class="movie-meta">
+                <span><i class="bi bi-clock"></i> 130 mnt</span>
+                <span><i class="bi bi-flag"></i> Indonesia • 2025</span>
+              </div>
+              <a href="#" class="btn-ticket" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                data-film="Sore: Istri dari Masa Depan">
+                🎟 Beli Tiket
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Avatar (2009) -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2d4 fade-in-up">
+          <div class="movie-card">
+            <div class="movie-poster-wrapper">
+              <!--
+                Poster: Avatar (2009) — James Cameron
+                Source: The Movie Database (TMDB)
+              -->
+              <img class="movie-poster" src="https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
+                alt="Poster film Avatar 2009" loading="lazy" />
+              <span class="movie-genre-tag">Sci-Fi</span>
+              <div class="movie-rating">
+                <i class="bi bi-star-fill"></i> 7.9
+              </div>
+              <div class="movie-poster-overlay">
+                <a href="#" class="btn-watch-trailer" target="_blank" rel="noopener">
+                  <i class="bi bi-play-fill"></i> Trailer
+                </a>
+              </div>
+            </div>
+            <div class="movie-info">
+              <h3 class="movie-title">Avatar</h3>
+              <div class="movie-meta">
+                <span><i class="bi bi-clock"></i> 162 mnt</span>
+                <span><i class="bi bi-flag"></i> USA • 2009</span>
+              </div>
+              <a href="#" class="btn-ticket" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                data-film="Avatar (2009)">
+                🎟 Beli Tiket
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Avatar: The Way of Water (2022) -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2d4 fade-in-up">
+          <div class="movie-card">
+            <div class="movie-poster-wrapper">
+              <!--
+                Poster: Avatar: The Way of Water (2022) — James Cameron
+                Source: The Movie Database (TMDB)
+              -->
+              <img class="movie-poster" src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+                alt="Poster film Avatar: The Way of Water" loading="lazy" />
+              <span class="movie-genre-tag">Sci-Fi</span>
+              <div class="movie-rating">
+                <i class="bi bi-star-fill"></i> 7.6
+              </div>
+              <div class="movie-poster-overlay">
+                <a href="#" class="btn-watch-trailer" target="_blank" rel="noopener">
+                  <i class="bi bi-play-fill"></i> Trailer
+                </a>
+              </div>
+            </div>
+            <div class="movie-info">
+              <h3 class="movie-title">Avatar: The Way of Water</h3>
+              <div class="movie-meta">
+                <span><i class="bi bi-clock"></i> 192 mnt</span>
+                <span><i class="bi bi-flag"></i> USA • 2022</span>
+              </div>
+              <a href="#" class="btn-ticket" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                data-film="Avatar: The Way of Water">
+                🎟 Beli Tiket
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Avatar: Fire and Ash (2025) -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2d4 fade-in-up">
+          <div class="movie-card">
+            <div class="movie-poster-wrapper">
+              <!--
+                Poster: Avatar: Fire and Ash (2025) — James Cameron
+                Source: The Movie Database (TMDB)
+              -->
+              <img class="movie-poster" src="https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
+                alt="Poster film Avatar: Fire and Ash" loading="lazy" />
+              <span class="movie-genre-tag" style="background:var(--secondary); color:#0A0A0F;">NEW</span>
+              <div class="movie-rating">
+                <i class="bi bi-star-fill"></i> 8.4
+              </div>
+              <div class="movie-poster-overlay">
+                <a href="#" class="btn-watch-trailer" target="_blank" rel="noopener">
+                  <i class="bi bi-play-fill"></i> Trailer
+                </a>
+              </div>
+            </div>
+            <div class="movie-info">
+              <h3 class="movie-title">Avatar: Fire and Ash</h3>
+              <div class="movie-meta">
+                <span><i class="bi bi-clock"></i> 175 mnt</span>
+                <span><i class="bi bi-flag"></i> USA • 2025</span>
+              </div>
+              <a href="#" class="btn-ticket" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                data-film="Avatar: Fire and Ash">
+                🎟 Beli Tiket
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Avengers: Endgame (2019) -->
+        <div class="col-6 col-md-4 col-lg-3 col-xl-2d4 fade-in-up">
+          <div class="movie-card">
+            <div class="movie-poster-wrapper">
+              <!--
+                Poster: Avengers: Endgame (2019) — Marvel Studios
+                Source: The Movie Database (TMDB)
+              -->
+              <img class="movie-poster" src="https://image.tmdb.org/t/p/w500/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg"
+                alt="Poster film Avengers: Endgame" loading="lazy" />
+              <span class="movie-genre-tag">Action</span>
+              <div class="movie-rating">
+                <i class="bi bi-star-fill"></i> 8.4
+              </div>
+              <div class="movie-poster-overlay">
+                <a href="#" class="btn-watch-trailer" target="_blank" rel="noopener">
+                  <i class="bi bi-play-fill"></i> Trailer
+                </a>
+              </div>
+            </div>
+            <div class="movie-info">
+              <h3 class="movie-title">Avengers: Endgame</h3>
+              <div class="movie-meta">
+                <span><i class="bi bi-clock"></i> 181 mnt</span>
+                <span><i class="bi bi-flag"></i> USA • 2019</span>
+              </div>
+              <a href="#" class="btn-ticket" data-bs-toggle="modal" data-bs-target="#bookingModal"
+                data-film="Avengers: Endgame">
+                🎟 Beli Tiket
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+  </section>
+
+  <!-- ==============================================================
+       JADWAL / SCHEDULE SECTION
+       ============================================================== -->
+  <section id="schedule" class="section-schedule">
+    <div class="container">
+
+      <span class="section-tag fade-in-up">🗓 Jadwal Tayang</span>
+      <h2 class="section-title fade-in-up">Pilih Tanggal &amp; Jam Tayang</h2>
+      <p class="section-subtitle fade-in-up">Pesan lebih awal, kursimu lebih terjamin.</p>
+      <div class="divider-line fade-in-up mb-4"></div>
+
+      <!-- Date Selector -->
+      <div class="d-flex gap-3 mb-4 flex-wrap fade-in-up">
+        <div class="schedule-date-btn active">
+          <div class="schedule-date-day">Hari Ini</div>
+          <div class="schedule-date-num">13</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Jum</div>
+          <div class="schedule-date-num">14</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Sab</div>
+          <div class="schedule-date-num">15</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Min</div>
+          <div class="schedule-date-num">16</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Sen</div>
+          <div class="schedule-date-num">17</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Sel</div>
+          <div class="schedule-date-num">18</div>
+        </div>
+        <div class="schedule-date-btn">
+          <div class="schedule-date-day">Rab</div>
+          <div class="schedule-date-num">19</div>
+        </div>
+      </div>
+
+      <!-- Schedule Table -->
+      <div class="schedule-table fade-in-up">
+
+        <!-- Row: Sore -->
+        <div class="schedule-row">
+          <img class="schedule-poster-mini" src="https://image.tmdb.org/t/p/w500/rpqkqiqv1nl9MbdnOLKLbqqkJSj.jpg"
+            alt="Sore: Istri dari Masa Depan" />
+          <div class="schedule-info">
+            <div class="schedule-movie-title">Sore: Istri dari Masa Depan</div>
+            <div class="schedule-movie-meta">Romance · 130 mnt · Studio 3</div>
+          </div>
+          <div class="schedule-times">
+            <button class="time-slot active" type="button">10:30</button>
+            <button class="time-slot" type="button">13:00</button>
+            <button class="time-slot" type="button">15:45</button>
+            <button class="time-slot" type="button">18:30</button>
+            <button class="time-slot" type="button">21:00</button>
+          </div>
+        </div>
+
+        <!-- Row: Avatar 2009 -->
+        <div class="schedule-row">
+          <img class="schedule-poster-mini" src="https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
+            alt="Avatar 2009" />
+          <div class="schedule-info">
+            <div class="schedule-movie-title">Avatar (2009)</div>
+            <div class="schedule-movie-meta">Sci-Fi · 162 mnt · Studio IMAX</div>
+          </div>
+          <div class="schedule-times">
+            <button class="time-slot" type="button">11:00</button>
+            <button class="time-slot" type="button">14:15</button>
+            <button class="time-slot active" type="button">17:30</button>
+            <button class="time-slot" type="button">20:45</button>
+          </div>
+        </div>
+
+        <!-- Row: Avatar Way of Water -->
+        <div class="schedule-row">
+          <img class="schedule-poster-mini" src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+            alt="Avatar: The Way of Water" />
+          <div class="schedule-info">
+            <div class="schedule-movie-title">Avatar: The Way of Water</div>
+            <div class="schedule-movie-meta">Sci-Fi · 192 mnt · Studio IMAX</div>
+          </div>
+          <div class="schedule-times">
+            <button class="time-slot" type="button">10:00</button>
+            <button class="time-slot active" type="button">13:30</button>
+            <button class="time-slot" type="button">17:00</button>
+            <button class="time-slot" type="button">20:30</button>
+          </div>
+        </div>
+
+        <!-- Row: Avatar Fire and Ash -->
+        <div class="schedule-row">
+          <img class="schedule-poster-mini" src="https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg"
+            alt="Avatar: Fire and Ash" />
+          <div class="schedule-info">
+            <div class="schedule-movie-title">Avatar: Fire and Ash</div>
+            <div class="schedule-movie-meta">Sci-Fi · 175 mnt · Studio 4DX</div>
+          </div>
+          <div class="schedule-times">
+            <button class="time-slot" type="button">11:30</button>
+            <button class="time-slot" type="button">14:45</button>
+            <button class="time-slot active" type="button">18:00</button>
+            <button class="time-slot" type="button">21:15</button>
+          </div>
+        </div>
+
+        <!-- Row: Avengers -->
+        <div class="schedule-row">
+          <img class="schedule-poster-mini" src="https://image.tmdb.org/t/p/w500/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg"
+            alt="Avengers: Endgame" />
+          <div class="schedule-info">
+            <div class="schedule-movie-title">Avengers: Endgame</div>
+            <div class="schedule-movie-meta">Action · 181 mnt · Studio Premier</div>
+          </div>
+          <div class="schedule-times">
+            <button class="time-slot" type="button">10:45</button>
+            <button class="time-slot active" type="button">14:00</button>
+            <button class="time-slot" type="button">17:15</button>
+            <button class="time-slot" type="button">20:30</button>
+          </div>
+        </div>
+
+      </div><!-- /schedule-table -->
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       PRICING SECTION
+       ============================================================== -->
+  <section id="pricing" class="section-pricing">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="section-tag fade-in-up">💺 Kategori Kursi</span>
+        <h2 class="section-title fade-in-up">Pilih Kategori Tiket</h2>
+        <p class="section-subtitle fade-in-up">Setiap kategori dirancang untuk memenuhi kebutuhan dan preferensi kamu.
+        </p>
+        <div class="divider-line fade-in-up mx-auto"></div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Regular -->
+        <div class="col-md-6 col-lg-3 fade-in-up">
+          <div class="pricing-card">
+            <div class="pricing-icon">🎫</div>
+            <div class="pricing-type">Regular</div>
+            <div class="pricing-price">Rp 50K</div>
+            <div class="pricing-period">per orang / per film</div>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check-circle-fill"></i> Kursi standar nyaman</li>
+              <li><i class="bi bi-check-circle-fill"></i> Studio regular</li>
+              <li><i class="bi bi-check-circle-fill"></i> Layar Full HD</li>
+              <li><i class="bi bi-check-circle-fill"></i> Sound Dolby Digital</li>
+              <li><i class="bi bi-x-circle text-muted"></i> Snack Bundle</li>
+              <li><i class="bi bi-x-circle text-muted"></i> Prioritas Booking</li>
+            </ul>
+            <a href="#" class="btn-pricing" data-bs-toggle="modal" data-bs-target="#bookingModal"
+              data-film="Pilih Film (Regular)">
+              Pilih Regular
+            </a>
+          </div>
+        </div>
+
+        <!-- Premium — Featured -->
+        <div class="col-md-6 col-lg-3 fade-in-up">
+          <div class="pricing-card featured">
+            <div class="pricing-badge">⭐ Paling Populer</div>
+            <div class="pricing-icon">🎬</div>
+            <div class="pricing-type">Premium</div>
+            <div class="pricing-price">Rp 85K</div>
+            <div class="pricing-period">per orang / per film</div>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check-circle-fill"></i> Kursi premium recliner</li>
+              <li><i class="bi bi-check-circle-fill"></i> Studio Premium</li>
+              <li><i class="bi bi-check-circle-fill"></i> Layar 4K Ultra HD</li>
+              <li><i class="bi bi-check-circle-fill"></i> Dolby Atmos Sound</li>
+              <li><i class="bi bi-check-circle-fill"></i> Snack Bundle Gratis</li>
+              <li><i class="bi bi-check-circle-fill"></i> Prioritas Booking</li>
+            </ul>
+            <a href="#" class="btn-pricing" data-bs-toggle="modal" data-bs-target="#bookingModal"
+              data-film="Pilih Film (Premium)">
+              Pilih Premium
+            </a>
+          </div>
+        </div>
+
+        <!-- VIP -->
+        <div class="col-md-6 col-lg-3 fade-in-up">
+          <div class="pricing-card">
+            <div class="pricing-icon">👑</div>
+            <div class="pricing-type">VIP Lounge</div>
+            <div class="pricing-price">Rp 150K</div>
+            <div class="pricing-period">per orang / per film</div>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check-circle-fill"></i> Sofa mewah two-seater</li>
+              <li><i class="bi bi-check-circle-fill"></i> Studio Private VIP</li>
+              <li><i class="bi bi-check-circle-fill"></i> Layar 4K IMAX-style</li>
+              <li><i class="bi bi-check-circle-fill"></i> Dolby Atmos + Bass</li>
+              <li><i class="bi bi-check-circle-fill"></i> Makan malam premium</li>
+              <li><i class="bi bi-check-circle-fill"></i> Check-in khusus &amp; butler</li>
+            </ul>
+            <a href="#" class="btn-pricing" data-bs-toggle="modal" data-bs-target="#bookingModal"
+              data-film="Pilih Film (VIP)">
+              Pilih VIP
+            </a>
+          </div>
+        </div>
+
+        <!-- 4DX -->
+        <div class="col-md-6 col-lg-3 fade-in-up">
+          <div class="pricing-card">
+            <div class="pricing-icon">🎢</div>
+            <div class="pricing-type">4DX Experience</div>
+            <div class="pricing-price">Rp 120K</div>
+            <div class="pricing-period">per orang / per film</div>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check-circle-fill"></i> Kursi gerak sinkron</li>
+              <li><i class="bi bi-check-circle-fill"></i> Studio 4DX</li>
+              <li><i class="bi bi-check-circle-fill"></i> Angin, air, &amp; aroma</li>
+              <li><i class="bi bi-check-circle-fill"></i> Efek petir &amp; kabut</li>
+              <li><i class="bi bi-check-circle-fill"></i> Snack combo</li>
+              <li><i class="bi bi-x-circle text-muted"></i> Butler service</li>
+            </ul>
+            <a href="#" class="btn-pricing" data-bs-toggle="modal" data-bs-target="#bookingModal"
+              data-film="Pilih Film (4DX)">
+              Pilih 4DX
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       FACILITIES SECTION
+       ============================================================== -->
+  <section id="facilities" class="section-facilities">
+    <div class="container">
+
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-5">
+          <span class="section-tag fade-in-up">🏛 Fasilitas Kami</span>
+          <h2 class="section-title fade-in-up">Didesain untuk<br />Kenikmatan Terbaik</h2>
+          <div class="divider-line fade-in-up"></div>
+          <p class="section-subtitle fade-in-up pe-lg-4">
+            Setiap sudut Parlord Bioskop dibangun dengan mempertimbangkan kenyamanan,
+            kecanggihan teknologi, dan pengalaman penonton yang tak terlupakan.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-3">
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-display"></i></div>
+                <h4 class="facility-title">Layar 4K Ultra HD</h4>
+                <p class="facility-desc">Resolusi 4K dengan kecerahan tinggi menghadirkan gambar yang tajam dan jernih
+                  di setiap sudut studionya.</p>
+              </div>
+            </div>
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-speaker-fill"></i></div>
+                <h4 class="facility-title">Dolby Atmos Sound</h4>
+                <p class="facility-desc">Teknologi audio tiga dimensi yang memposisikan suara dari berbagai arah untuk
+                  pengalaman imersif.</p>
+              </div>
+            </div>
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-person-workspace"></i></div>
+                <h4 class="facility-title">Kursi Recliner Premium</h4>
+                <p class="facility-desc">Kursi berbahan kulit sintetis premium dengan sandaran fleksibel yang dapat
+                  disesuaikan.</p>
+              </div>
+            </div>
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-cup-hot-fill"></i></div>
+                <h4 class="facility-title">Lounge &amp; Café</h4>
+                <p class="facility-desc">Tersedia lounge modern dengan kafe yang menyajikan berbagai pilihan minuman dan
+                  camilan artisan.</p>
+              </div>
+            </div>
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-wifi"></i></div>
+                <h4 class="facility-title">Free WiFi Cepat</h4>
+                <p class="facility-desc">Koneksi internet berkecepatan tinggi di seluruh area gedung — gratis untuk
+                  semua pengunjung.</p>
+              </div>
+            </div>
+
+            <div class="col-6 fade-in-up">
+              <div class="facility-card">
+                <div class="facility-icon-wrap"><i class="bi bi-p-circle-fill"></i></div>
+                <h4 class="facility-title">Parkir Luas &amp; Aman</h4>
+                <p class="facility-desc">Area parkir bertingkat with CCTV 24 jam yang mampu menampung ratusan kendaraan
+                  roda dua dan empat.</p>
+              </div>
+            </div>
+
+          </div><!-- /row -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       PROMO SECTION
+       ============================================================== -->
+  <section id="promo" class="section-promo">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="section-tag fade-in-up">🎁 Promo &amp; Penawaran</span>
+        <h2 class="section-title fade-in-up">Hemat Lebih Banyak</h2>
+        <p class="section-subtitle fade-in-up">Manfaatkan berbagai promo eksklusif yang sayang untuk dilewatkan.</p>
+        <div class="divider-line fade-in-up mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Promo 1: Weekend -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #1a0a2e 0%, #E50914 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Weekend Special</span>
+              <h4 class="promo-title">Diskon 30% Setiap Sabtu–Minggu</h4>
+              <p class="promo-desc">Berlaku untuk semua kategori kursi. Min. 2 tiket.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 2: Student -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #0a2040 0%, #1a6fa0 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Pelajar &amp; Mahasiswa</span>
+              <h4 class="promo-title">Harga Tiket Mulai Rp 35.000</h4>
+              <p class="promo-desc">Tunjukkan kartu pelajar / KTM aktif di loket.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 3: Early Bird -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #1a240a 0%, #4a7c10 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Early Bird</span>
+              <h4 class="promo-title">Beli 3 Hari Sebelumnya, Diskon 20%</h4>
+              <p class="promo-desc">Pesan lebih awal, hemat lebih banyak — kursi premium masih tersedia!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 4: Couple -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #2a0a1a 0%, #9a1060 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Couple Package</span>
+              <h4 class="promo-title">2 Tiket Premium + 2 Popcorn Rp 150K</h4>
+              <p class="promo-desc">Spesial untuk pasangan. Nikmati film romantis bersama.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 5: Birthday -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #1a1a0a 0%, #c8a010 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Ulang Tahun</span>
+              <h4 class="promo-title">Gratis 1 Tiket di Hari Ultah Kamu!</h4>
+              <p class="promo-desc">Daftar akun Parlord dan verifikasi tanggal lahir untuk klaim hadiah.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 6: Family -->
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="promo-card">
+            <div class="promo-card-bg" style="background: linear-gradient(135deg, #0a1a2a 0%, #1a5080 100%);"></div>
+            <div class="promo-card-body">
+              <span class="promo-tag">Family Package</span>
+              <h4 class="promo-title">4 Tiket + 4 Combo Snack Rp 280K</h4>
+              <p class="promo-desc">Berlaku setiap hari. Cocok untuk liburan keluarga bersama.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       CALL TO ACTION / NEWSLETTER
+       ============================================================== -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6">
+          <h2 class="cta-title">Jangan Sampai Kehabisan<br />Tiket Film Favoritmu!</h2>
+          <p class="cta-subtitle mt-3">
+            Daftarkan emailmu dan dapatkan notifikasi jadwal terbaru,
+            promo eksklusif, dan penawaran khusus dari Parlord Bioskop.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <!-- Newsletter form with client-side validation -->
+          <div class="cta-form-wrapper" id="ctaNewsletterForm">
+            <i class="bi bi-envelope-fill" style="color:rgba(255,255,255,0.6);"></i>
+            <input id="ctaEmailInput" class="cta-input" type="email" placeholder="Masukkan email kamu..." />
+            <button id="ctaSubmitBtn" class="btn-cta-sub" type="button">
+              Daftar Sekarang
+            </button>
+          </div>
+          <p style="font-size:0.75rem; opacity:0.65; margin-top:10px; position:relative; z-index:1;">
+            <i class="bi bi-shield-check me-1"></i>
+            Privasi kamu terjaga. Tidak ada spam, unsubscribe kapan saja.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       FOOTER
+       ============================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Brand -->
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a href="#hero" class="navbar-brand-logo">
+              <div class="navbar-brand-icon">🎬</div>
+              <span class="navbar-brand-text">Parlord<span> Bioskop</span></span>
+            </a>
+          </div>
+          <p class="footer-desc">
+            Hadirkan pengalaman sinema premium yang tak terlupakan. Dengan teknologi
+            terkini dan layanan terbaik, setiap kunjungan menjadi momen istimewa.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram Parlord Bioskop">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="Twitter Parlord Bioskop">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook Parlord Bioskop">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube Parlord Bioskop">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="TikTok Parlord Bioskop">
+              <i class="bi bi-tiktok"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h5 class="footer-heading">Navigasi</h5>
+          <ul class="footer-links">
+            <li><a href="#hero"><i class="bi bi-chevron-right"></i> Beranda</a></li>
+            <li><a href="#now-playing"><i class="bi bi-chevron-right"></i> Film Tayang</a></li>
+            <li><a href="#schedule"><i class="bi bi-chevron-right"></i> Jadwal</a></li>
+            <li><a href="#pricing"><i class="bi bi-chevron-right"></i> Harga Tiket</a></li>
+            <li><a href="#facilities"><i class="bi bi-chevron-right"></i> Fasilitas</a></li>
+            <li><a href="#promo"><i class="bi bi-chevron-right"></i> Promo</a></li>
+          </ul>
+        </div>
+
+        <!-- Info -->
+        <div class="col-6 col-lg-2">
+          <h5 class="footer-heading">Informasi</h5>
+          <ul class="footer-links">
+            <li><a href="#"><i class="bi bi-chevron-right"></i> Tentang Kami</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> Karir</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> S&K Berlaku</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> Kebijakan Privasi</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> FAQ</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> Advertise</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-lg-4">
+          <h5 class="footer-heading">Hubungi Kami</h5>
+
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="footer-contact-text">
+              <strong>Alamat Utama</strong>
+              Jl. Sinema Raya No. 88, Pusat Perbelanjaan Parlord City,<br />
+              Jakarta Pusat 10110
+            </div>
+          </div>
+
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div class="footer-contact-text">
+              <strong>Call Center</strong>
+              (021) 8888-2626
+            </div>
+          </div>
+
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div class="footer-contact-text">
+              <strong>Email</strong>
+              info@parlordbioskop.id
+            </div>
+          </div>
+
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="bi bi-clock-fill"></i></div>
+            <div class="footer-contact-text">
+              <strong>Jam Operasional</strong>
+              Setiap hari: 09.00 – 23.30 WIB
+            </div>
+          </div>
+
+        </div>
+
+      </div><!-- /row -->
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom mt-5">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <p class="footer-bottom-text mb-0">
+            &copy; 2025 <a href="#">Parlord Bioskop</a>. All rights reserved.
+            Built with <i class="bi bi-heart-fill" style="color:var(--primary);"></i>
+            using Bootstrap 5.
+          </p>
+          <p class="footer-bottom-text mb-0">
+            <a href="#">Kebijakan Privasi</a> &nbsp;·&nbsp;
+            <a href="#">Syarat &amp; Ketentuan</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==============================================================
+       BOOKING MODAL
+       Lightweight modal triggered by every "Beli Tiket" button.
+       Displays the selected film name dynamically.
+       ============================================================== -->
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content"
+        style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:var(--radius-card);">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title" id="bookingModalLabel" style="font-family:'Outfit',sans-serif; font-weight:800;">
+            🎟 Pesan Tiket
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:4px;">Film yang dipilih:</p>
+          <p id="bookingFilmName"
+            style="font-family:'Outfit',sans-serif; font-weight:700; font-size:1.1rem; color:var(--primary);">
+            —
+          </p>
+          <hr style="border-color:var(--dark-border);" />
+          <p style="font-size:0.85rem; color:var(--text-muted);">
+            Fitur pemesanan tiket online sedang dalam pengembangan.
+            Untuk sementara, pemesanan dapat dilakukan melalui loket atau hubungi kami di:
+          </p>
+          <div class="d-flex gap-3 flex-wrap mt-3">
+            <a href="tel:02188882626" class="btn-primary-parlord" style="font-size:0.82rem; padding:9px 18px;">
+              <i class="bi bi-telephone-fill"></i> Hubungi Kami
+            </a>
+            <a href="https://wa.me/628118882626" target="_blank" rel="noopener" class="btn-outline-parlord"
+              style="font-size:0.82rem; padding:9px 18px;">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 Bundle JS (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jrkBmYA0mN9O0PaE631ya0n8MoFI" crossorigin="anonymous"></script>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
